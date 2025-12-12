@@ -25,7 +25,7 @@ fee, blacklist, reservation, log)을 모두 JPA 엔티티로 매핑하고,
    - `province/city/district/dong` 값이 "전체" 혹은 빈 값이면 해당 조건은 무시
    - LIKE 검색으로 필터링
 
-4. **위치별 검색: 지도 위 마커 클릭 시 정보**
+4. **위치별 검색: 지도 위 마커 클릭 시 정보** (구현 취소)
    - 2,3번 API의 응답이 `ParkingLotDto(id, name, address, availableSpots, basePrice)` 형태라
      지도 마커 클릭 시 상세 정보 팝업에 그대로 사용 가능
 
